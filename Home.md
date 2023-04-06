@@ -17,6 +17,7 @@
 ### SkiEasy Data Models ℹ️ 
 * [Users]()
 * [Skiis]()
+* [Snowboards]()
 * [Listings]()
 
 ## Team Members: 👥 
