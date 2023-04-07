@@ -7,7 +7,8 @@ skiBoolean,
 boardBoolean,
 height,
 gender,
-bootSize
+bootSize,
+neighborhood
 }
 ```
 
