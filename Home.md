@@ -11,7 +11,7 @@
 
 ### SkiEasy User Interfaces 💻 
 * [Finalized User Interfaces]()
-* [Tyler Paper Prototype UIs](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Tyler-Lowe-Paper-Prototype-UIs)
+* [Tyler Paper Prototype UIs](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Paper-Prototype-UIs-:-Tyler-Lowe)
 * [Nick Paper Prototype UIs](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Paper-Prototype-UIs-:-Nick-Wernink)
 
 ### SkiEasy Data Models ℹ️ 
