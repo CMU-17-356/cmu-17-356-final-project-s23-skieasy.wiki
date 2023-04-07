@@ -17,7 +17,7 @@ skiBoolean
 }
 ```
 
-## Snowboard-Listing Example
+## Gear-Listing Example
 ```javascript
 {
 
