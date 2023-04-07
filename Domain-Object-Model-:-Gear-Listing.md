@@ -14,7 +14,8 @@ bootsName,
 gearHeight,
 bootSize,
 gender,
-skiBoolean
+skiBoolean,
+boardBoolean
 }
 ```
 
