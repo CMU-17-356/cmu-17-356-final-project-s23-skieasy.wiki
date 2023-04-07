@@ -18,7 +18,6 @@
 * [Users](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Modal-:-User)
 * [Skiis](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Model-:-Ski)
 * [Snowboards](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Model-:-Snowboard)
-* [Listings](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Modal-:-Listing)
 
 ## Team Members: 👥 
 * Alex Barrios
