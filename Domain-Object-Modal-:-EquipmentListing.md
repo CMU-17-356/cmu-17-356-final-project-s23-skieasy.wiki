@@ -5,8 +5,9 @@
  * Encapsulates a user listing for equipment and is the date windows gear is available.
  */
 {
-    "equipmentListingId": String,    // Unique ID for the equipment listing (PK)
+    "equipmentListingId": String,   // Unique ID for the equipment listing (PK)
     "equipmentId"       : String,   // The equipment which the listing window is for (FK)
+    'profileId"         : String,   // The profile that created the listing (FK)
     "startDate"         : Date,     // The start date for the equipment listing (granularity: YYYY-MM-DD)
     "endDate"           : Date,     // The end date for the equipment listing (granularity: YYYY-MM-DD)
 }
