@@ -16,7 +16,9 @@
 
 ### SkiEasy Data Models ℹ️ 
 * [Users](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Modal-:-User)
-* [Listing](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Model-:-Gear-Listing)
+* [Equipment](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Model-:-Equipment)
+* [EquipmentListing](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Modal-:-EquipmentListing)
+* [EquipmentReservation](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Model-:-EquipmentReservation)
 
 ## Team Members: 👥 
 * Alex Barrios
