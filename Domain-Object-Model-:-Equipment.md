@@ -14,6 +14,7 @@
     "equipmentProductName": String,              // Name of the equipment (brand + product name) 
     "bindingsProductName" : String,              // Name of bindings (brand + product name)
     "bootsProductName"    : String,              // Name of the boots (brand + product name)
+    "skillLevel"          : String,              // ENUM value (Beginner, Intermediate, Advanced, Expert)
     "equipmentHeight"     : Integer,             // Equipment height (in inches)
     "bootSize"            : Decimal,             // Boot size (in US shoe sizes)
     "wearStatus"          : String,              // ENUM value for the state of the equipment (Factory-New, Minimal-Wear, Field-Tested, Well-Worn, Battle-Scarred)
