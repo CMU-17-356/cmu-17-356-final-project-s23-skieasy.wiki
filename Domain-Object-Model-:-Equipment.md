@@ -6,7 +6,7 @@
  */
 {
     "equipmentId"         : String,              // Unique ID for equipment rental object (PK)
-    "userId"              : String,              // User ID derived from O-Auth account (FK)
+    "profileId"           : String,              // Profile ID from profile object (PK)
     "title"               : String,              // Title for the equipment
     "description"         : String,              // Description of the equipment
     "price"               : Integer,             // Equipment price/day
@@ -30,11 +30,12 @@
     "userId"              : "k3nJyFJIA3p62DWOkLO6OJNi87GYXFmP",
     "title"               : "Nordica Enforcers + Gravity Boots Combo",
     "description"         : "Renting out my equipment from last season. The kit comes with a set of male Nordica enforcer skiis, Gravity Boots, and Tyrolia Attack 14 bindings...",
-    "price"               : 2200,                                                                                                                                                     // $22 => 2200
+    "price"               : 22.00,                                                                                                                                                     
     "neighborhood"        : "Shadyside",
     "equipmentProductName": "Nordica Enforcer 100",
     "bindingsProductName" : "Tyrolia Attack 14 Gripwalk",
     "bootsProductName"    : "Gravity Boots",
+    "skillLevel"          : "Expert",
     "equipmentHeight"     : 68,
     "bootSize"            : 10.5,
     "wearStatus"          : "Minimal-Wear",
