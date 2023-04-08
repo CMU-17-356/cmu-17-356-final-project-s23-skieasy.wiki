@@ -18,6 +18,7 @@
 {
     "equipmentListingId": "dab8c770-d5a1-11ed-afa1-0242ac120002"
     "equipmentId"       : "00112233-4455-6677-8899-aabbccddeeff",
+    "profileId"           : "k3nJyFJIA3p62DWOkLO6OJNi87GYXFmP",
     "startDate"         : 2024-01-10,
     "endDate"           : 2024-03-05,
 }
