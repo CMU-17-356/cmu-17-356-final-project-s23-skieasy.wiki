@@ -9,7 +9,7 @@
     "userId"              : String,              // User ID derived from O-Auth account (FK)
     "title"               : String,              // Title for the equipment
     "description"         : String,              // Description of the equipment
-    "price"               : Integer,             // Equipment price/day (represented in US cents, $1.25 => 125)
+    "price"               : Integer,             // Equipment price/day
     "neighborhood"        : String,              // ENUM value for one of neighborhoods in Pittsburgh where equipment is located
     "equipmentProductName": String,              // Name of the equipment (brand + product name) 
     "bindingsProductName" : String,              // Name of bindings (brand + product name)
