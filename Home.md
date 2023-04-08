@@ -15,7 +15,7 @@
 * [Nick Paper Prototype UIs](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Paper-Prototype-UIs-:-Nick-Wernink)
 
 ### SkiEasy Data Models ℹ️ 
-* [Users](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Modal-:-User)
+* [User](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Modal-:-User)
 * [Equipment](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Model-:-Equipment)
 * [EquipmentListing](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Modal-:-EquipmentListing)
 * [EquipmentReservation](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Model-:-EquipmentReservation)
