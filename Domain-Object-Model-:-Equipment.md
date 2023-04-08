@@ -5,20 +5,20 @@
  * Encapsulates both Ski/Snowboard as they are nearly same for our application purposes.
  */
 {
-    "equipmentId"         : String,       // Unique ID for equipment rental object (PK)
-    "userId"              : String,       // User ID derived from O-Auth account (FK)
-    "title"               : String,       // Title for the equipment
-    "description"         : String,       // Description of the equipment
-    "price"               : Integer,      // Equipment price/day (represented in US cents, $1.25 => 125)
-    "neighborhood"        : String,       // ENUM value for one of neighborhoods in Pittsburgh where equipment is located
-    "equipmentProductName": String,       // Name of the equipment (brand + product name) 
-    "bindingsProductName" : String,       // Name of bindings (brand + product name)
-    "bootsProductName"    : String,       // Name of the boots (brand + product name)
-    "equipmentHeight"     : Integer,      // Equipment height (in inches)
-    "bootSize"            : Decimal,      // Boot size (in US shoe sizes)
-    "wearStatus"          : String,       // ENUM value for the state of the equipment (Factory-New, Minimal-Wear, Field-Tested, Well-Worn, Battle-Scarred)
-    "skiBoolean"          : Boolean,      // Boolean if the equipment is skiis (otherwise snowboard)
-    "images"              : [ String ],   // Array of URLs that point to uploaded images of equipment
+    "equipmentId"         : String,              // Unique ID for equipment rental object (PK)
+    "userId"              : String,              // User ID derived from O-Auth account (FK)
+    "title"               : String,              // Title for the equipment
+    "description"         : String,              // Description of the equipment
+    "price"               : Integer,             // Equipment price/day (represented in US cents, $1.25 => 125)
+    "neighborhood"        : String,              // ENUM value for one of neighborhoods in Pittsburgh where equipment is located
+    "equipmentProductName": String,              // Name of the equipment (brand + product name) 
+    "bindingsProductName" : String,              // Name of bindings (brand + product name)
+    "bootsProductName"    : String,              // Name of the boots (brand + product name)
+    "equipmentHeight"     : Integer,             // Equipment height (in inches)
+    "bootSize"            : Decimal,             // Boot size (in US shoe sizes)
+    "wearStatus"          : String,              // ENUM value for the state of the equipment (Factory-New, Minimal-Wear, Field-Tested, Well-Worn, Battle-Scarred)
+    "equipmentType"       : String               // ENUM value (ski or snowboard)
+    "images"              : [ [String, String] ] // Array of URLs that point to uploaded images of equipment
 }
 ```
 
@@ -37,11 +37,11 @@
     "equipmentHeight"     : 68,
     "bootSize"            : 10.5,
     "wearStatus"          : "Minimal-Wear",
-    "skiBoolean"          : true,
+    "equipmentType"       : "ski",
     "images"              : [ 
-        "https://DOC-EXAMPLE-BUCKET1.s3.us-west-2.amazonaws.com/skis.png", 
-        "https://DOC-EXAMPLE-BUCKET1.s3.us-west-2.amazonaws.com/bindings.png",
-        "https://DOC-EXAMPLE-BUCKET1.s3.us-west-2.amazonaws.com/boots.png",
+        ["https://DOC-EXAMPLE-BUCKET1.s3.us-west-2.amazonaws.com/skis.png", "PNG"], 
+        ["https://DOC-EXAMPLE-BUCKET1.s3.us-west-2.amazonaws.com/bindings.png", "PNG"],
+        ["https://DOC-EXAMPLE-BUCKET1.s3.us-west-2.amazonaws.com/boots.png", "PNG"]
     ],
 }
 ```
