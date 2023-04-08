@@ -7,7 +7,7 @@
 {
     "equipmentListingId": String,   // Unique ID for the equipment listing (PK)
     "equipmentId"       : String,   // The equipment which the listing window is for (FK)
-    'profileId"         : String,   // The profile that created the listing (FK)
+    "profileId"         : String,   // The profile that created the listing (FK)
     "startDate"         : Date,     // The start date for the equipment listing (granularity: YYYY-MM-DD)
     "endDate"           : Date,     // The end date for the equipment listing (granularity: YYYY-MM-DD)
 }
