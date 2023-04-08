@@ -6,7 +6,7 @@
  */
 {
     "equipmentId"         : String,              // Unique ID for equipment rental object (PK)
-    "profileId"           : String,              // Profile ID from profile object (PK)
+    "profileId"           : String,              // Profile ID from profile object (FK)
     "title"               : String,              // Title for the equipment
     "description"         : String,              // Description of the equipment
     "price"               : Integer,             // Equipment price/day
@@ -27,7 +27,7 @@
 ```javascript
 {
     "equipmentId"         : "00112233-4455-6677-8899-aabbccddeeff",
-    "userId"              : "k3nJyFJIA3p62DWOkLO6OJNi87GYXFmP",
+    "profileId"           : "k3nJyFJIA3p62DWOkLO6OJNi87GYXFmP",
     "title"               : "Nordica Enforcers + Gravity Boots Combo",
     "description"         : "Renting out my equipment from last season. The kit comes with a set of male Nordica enforcer skiis, Gravity Boots, and Tyrolia Attack 14 bindings...",
     "price"               : 22.00,                                                                                                                                                     
