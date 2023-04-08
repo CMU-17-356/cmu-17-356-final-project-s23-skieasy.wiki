@@ -1,8 +1,8 @@
 ## User Object Data Model
 ```javascript
 {
-    "userId"      : String,    // User ID derived from OAuth account (PK)
-    "profileId"   : String,    // User ID derived from OAuth account (PK)
+    "userId"      : String,    // User ID derived from OAuth account (FK)
+    "profileId"   : String,    // Profile ID from profile object (PK)
     "neighborhood": String,    // ENUM value for one of neighborhoods in Pittsburgh
     "height"      : Integer,   // Rider height (in inches)
     "gender"      : String,    // ENUM value for a gender (M, F, N)
