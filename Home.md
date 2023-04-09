@@ -15,7 +15,9 @@ You cannot join friends plans to go skiing on the weekend because:
 
 ### Solution
 SkiEasy is a web application where ski equipment can be rented, acts as CMU marketplace for ski equipment
+
 Users can put up for rent any ski equipment they have such as gloves, pants, jackets, poles, snowboards, helmets, and skis
+
 Users can search for equipment nearby to make it easy to pick up
 
 ### Implementation
