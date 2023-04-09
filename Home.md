@@ -46,4 +46,4 @@ Users can :
 * Tyler Lowe (tjlowe)
 * Noel
 * Nick
-* Nikthika
+* Nikitha
