@@ -2,8 +2,6 @@ The "Must-Have" User Interfaces:
 
 - Welcome/Login: a simple welcome interface with the ability for the user to login with Google OAuth
 
-- Create an Account: a simple form for the user to fill out in order to create an account in the system with a username and password
-
 - Gallery View of Rental Listings (Home Page): a grid view of the rental listings available along with the ability to filter listings by parameters such as price, neighborhood, etc.
 
 - Create Listing: a form that accepts the title of listing as well as a description, any images, and more (this page can be reached via a button on the home page described above)
