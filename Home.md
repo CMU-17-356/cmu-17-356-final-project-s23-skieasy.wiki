@@ -47,3 +47,5 @@ Users can :
 * Noel D Souza
 * Nick Wernink
 * Nikitha Rao
+
+Don't miss the mountain with SkiEasy. Website coming soon!
