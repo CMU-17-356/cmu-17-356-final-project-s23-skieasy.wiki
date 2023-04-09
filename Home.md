@@ -3,7 +3,7 @@
 
 
 ## About 🔈 
-(Two-Minute Elevator Pitch)
+Looking to hit the slopes without breaking the bank? Our web application connects CMU students looking to rent ski and snowboard equipment, allowing you to enjoy winter sports without the hassle and expense of purchasing your own gear.
 
 ## How We Work 🏗️ 
 (Pitch Deck Content -- More fleshed out, not just a redirect)
