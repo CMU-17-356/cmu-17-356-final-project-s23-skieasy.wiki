@@ -48,4 +48,4 @@ Users can :
 * Nick Wernink
 * Nikitha Rao
 
-## Don't miss the mountain with SkiEasy. Website coming soon!
+### Don't miss the mountain with SkiEasy. Website coming soon!
