@@ -24,7 +24,7 @@ Users can :
 * Create a profile to post and/or rent equipment
 * Contact other users to ask about their equipment
 * Review other users and their equipment
-* Do an advanced search based on location + radius, price, size, equipment
+* Do an advanced search based on location, price, size, and equipment
 
 
 
