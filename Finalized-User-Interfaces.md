@@ -1,6 +1,6 @@
 The "Must-Have" User Interfaces:
 
-- Welcome/Login: a simple welcome interface with the ability for the user to login or click a button to go to the page to create an account
+- Welcome/Login: a simple welcome interface with the ability for the user to login with Google OAuth
 
 - Create an Account: a simple form for the user to fill out in order to create an account in the system with a username and password
 
