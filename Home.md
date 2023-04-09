@@ -44,6 +44,6 @@ Users can :
 ## Team Members: 👥 
 * Alex Barrios
 * Tyler Lowe (tjlowe)
-* Noel
-* Nick
-* Nikitha
+* Noel D Souza
+* Nick Wernink
+* Nikitha Rao
