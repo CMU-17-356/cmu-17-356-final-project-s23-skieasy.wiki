@@ -1,4 +1,4 @@
-# SkiEasy 🗻 ⛷️ 
+# SkiEasy ⛷️ 
 <img width="436" alt="Screenshot 2023-04-09 at 11 20 49" src="https://user-images.githubusercontent.com/79665965/230781390-9678868f-9850-4575-a1f5-17916a3c3c11.png">
 
 
