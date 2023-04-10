@@ -20,7 +20,7 @@ Users can search for equipment nearby to make it easy to pick up
 
 ### Implementation
 Simple web application developed with Django
-Users can :
+Users can:
 * Create a profile to post and/or rent equipment
 * Contact other users to ask about their equipment
 * Review other users and their equipment
