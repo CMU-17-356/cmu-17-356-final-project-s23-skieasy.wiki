@@ -1,4 +1,4 @@
-## User Object Data Model
+## Profile Object Data Model
 ```javascript
 {
     "userId"      : String,    // User ID derived from OAuth account (FK)
@@ -11,7 +11,7 @@
 }
 ```
 
-## User Example
+## Profile Example
 ```javascript
 {
     "userId"      : "k3nJyFJIA3p62DWOkLO6OJNi87GYXFmP",
