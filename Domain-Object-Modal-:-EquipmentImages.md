@@ -8,7 +8,7 @@
 }
 ```
 
-## Equipment Example
+## EquipmentImages Example
 ```javascript
 {
     "imageId"      : "k3nJyFJIA3p62DWOkLO6OJNi87GYXFmP",
