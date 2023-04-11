@@ -10,7 +10,6 @@
     "title"               : String,              // Title for the equipment
     "description"         : String,              // Description of the equipment
     "price"               : Integer,             // Equipment price/day
-    "neighborhood"        : String,              // ENUM value for one of neighborhoods in Pittsburgh where equipment is located
     "equipmentProductName": String,              // Name of the equipment (brand + product name) 
     "bindingsProductName" : String,              // Name of bindings (brand + product name)
     "bootsProductName"    : String,              // Name of the boots (brand + product name)
@@ -31,7 +30,6 @@
     "title"               : "Nordica Enforcers + Gravity Boots Combo",
     "description"         : "Renting out my equipment from last season. The kit comes with a set of male Nordica enforcer skiis, Gravity Boots, and Tyrolia Attack 14 bindings...",
     "price"               : 22.00,                                                                                                                                                     
-    "neighborhood"        : "Shadyside",
     "equipmentProductName": "Nordica Enforcer 100",
     "bindingsProductName" : "Tyrolia Attack 14 Gripwalk",
     "bootsProductName"    : "Gravity Boots",
