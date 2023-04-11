@@ -38,6 +38,7 @@ Users can:
 ### SkiEasy Data Models ℹ️ 
 * [Profile](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Modal-:-Profile)
 * [Equipment](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Model-:-Equipment)
+* [EquipmentImages](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Modal-:-EquipmentImages)
 * [EquipmentListing](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Modal-:-EquipmentListing)
 * [EquipmentReservation](https://github.com/CMU-17-356/cmu-17-356-final-project-s23-skieasy/wiki/Domain-Object-Model-:-EquipmentReservation)
 
